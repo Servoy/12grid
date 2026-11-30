@@ -1,9 +1,9 @@
 {
+  "exports": {
+    ".": "./src/public-api.ts"
+  },
   "name": "@servoy/12grid",
   "version": "2026.9.1",
-  "dependencies": {
-    "tslib": "*"
-  },
   "license": "MIT",
   "repository": {
     "type": "git",

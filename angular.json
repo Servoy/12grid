@@ -9,18 +9,24 @@
     "@servoy/12grid": {
       "projectType": "library",
       "root": "project",
-      "sourceRoot": "project/src",
+      "sourceRoot": "project",
       "prefix": "lib",
       "architect": {
         "build": {
-          "builder": "@angular/build:ng-packagr",
+          "builder": "@angular/build:library",
           "options": {
             "tsConfig": "project/tsconfig.lib.json",
-            "project": "project/ng-package.json"
+            "outputPath": "dist/12grid",
+            "assets": [
+              "project/12grid.css"
+            ]
           },
           "configurations": {
             "production": {
               "tsConfig": "project/tsconfig.lib.prod.json"
+            },
+            "development": {
+              "compilationMode": "full"
             }
           }
         },
